@@ -1,5 +1,3 @@
-Here is the complete summary in **Markdown (**`.md`**) format**, ready to copy into a file named `AWS-IAM-Access-Monitoring-System.md`.
-
 # AWS IAM Access Monitoring System – Project Summary
 
 ## Project Objective
